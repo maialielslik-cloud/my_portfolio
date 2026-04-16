@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAI | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f051d; color: #ffffff; margin: 0; scroll-behavior: smooth; }
+        .accent-color { color: #a855f7; }
+        
+        .bg-card { 
+            background-color: #1a0b2e; 
+            border: 1px solid #3b0764; 
+            border-radius: 12px; 
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .bg-card:hover { 
+            transform: translateY(-10px); 
+            border-color: #a855f7; 
+            box-shadow: 0 15px 30px rgba(168, 85, 247, 0.2); 
+        }
+        
+        .bg-card p, .bg-card h3, .bg-card span, .bg-card li { transition: all 0.3s ease; }
+        .bg-card:hover h3 { color: #d8b4fe; transform: translateX(5px); }
+        .bg-card:hover .skill-badge { transform: scale(1.1); background-color: rgba(168, 85, 247, 0.3); }
+
+        .skill-badge { background-color: rgba(168, 85, 247, 0.1); border: 1px solid #a855f7; padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; color: #d8b4fe; display: inline-block; }
+        
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        
+        .featured-card { border: 2px solid #a855f7 !important; }
+        .most-popular { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background-color: #a855f7; color: white; padding: 2px 15px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; }
+        
+        .contact-card { background-color: #130724; border: 1px solid #3b0764; border-radius: 12px; padding: 40px; text-align: center; transition: 0.4s; }
+        .contact-card:hover { border-color: #a855f7; transform: scale(1.05); }
+
+        .services-list li::before { content: "•"; color: #a855f7; font-weight: bold; display: inline-block; width: 1em; margin-left: -1em; }
+    </style>
+</head>
+<body>
+
+    <section class="min-h-screen flex items-center justify-center p-8 bg-[#0f051d]">
+        <div class="max-w-5xl w-full flex flex-col items-center gap-10 text-center">
+            
+            <div class="relative">
+                
+            </div>
+
+            <div class="flex flex-col items-center">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight tracking-tight mb-3">
+                    <span class="accent-color">Mai Ali Badawi</span><br>
+                    <span>Software Engineer</span>
+                </h1>
+                <h3 class="text-lg md:text-xl font-medium text-zinc-300 mb-10 uppercase tracking-[0.2em]">
+                    Mobile Application Developer
+                </h3>
+                
+                <div class="flex flex-row gap-5">
+                    <a href="#contact" class="bg-[#a855f7] text-white px-8 py-3 rounded-md font-semibold hover:bg-[#8b3fd6] transition transform hover:scale-105">
+                        Contact Me
+                    </a>
+                    <a href="#projects" class="border border-[#3b0764] text-white px-8 py-3 rounded-md font-semibold hover:bg-[rgba(168,85,247,0.1)] transition transform hover:scale-105">
+                        View Projects
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-[#0a0514] border-t border-white/5 reveal">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#a855f7] mb-10 tracking-tight">About Me</h2>
+            <p class="text-gray-300 text-lg md:text-xl leading-relaxed font-light italic">
+                "Results-driven Flutter Developer with 1+ year of experience in designing and developing cross-platform mobile applications using Flutter and Dart. Experienced in building scalable and high-performance applications, with strong knowledge of Firebase (Authentication, Cloud Firestore, Push Notifications). Skilled in state management (Bloc, Provider, Cubit) and API integration, with hands-on experience in integrating AI-powered features to enhance user experience. Strong background in UI/UX design, focusing on creating clean, responsive, and user-friendly interfaces. Graduate of the NTI Mobile Application Development Track, with solid foundations in software engineering and modern development practices. Proficient in Dart, C++, Python, and JavaScript, and experienced with Git and GitHub for version control."
+            </p>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-[#0f051d] reveal">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 underline decoration-[#a855f7] underline-offset-8">Featured <span class="accent-color">Projects</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-card p-8">
+                    <h3 class="text-2xl font-bold accent-color mb-2">Zara3ee App</h3>
+                    <p class="text-gray-400 text-sm mb-6 font-light">Zaraee: A pioneering graduation project; a Flutter-based application powered by the AI, aimed at digitizing agricultural guidance through an intelligent chatbot and a modern, user-centric design.</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-badge">Figma</span><span class="skill-badge">Dart</span><span class="skill-badge">Flutter</span><span class="skill-badge">Provider</span><span class="skill-badge">Firebase</span><span class="skill-badge">Ai</span></div>
+                </div>
+                <div class="bg-card p-8">
+                    <h3 class="text-2xl font-bold accent-color mb-2">E-commerce App</h3>
+                    <p class="text-gray-400 text-sm mb-6 font-light">E-commerce Application: A robust cross-platform shopping app featuring advanced state management, secure checkout flows, and seamless REST API integration, designed with a focus on high performance and clean UI.</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-badge">Dart</span><span class="skill-badge">UI/UX</span><span class="skill-badge">Flutter</span><span class="skill-badge">Provider</span><span class="skill-badge">Firebase</span><span class="skill-badge">Ai</span></div>
+                </div>
+                <div class="bg-card p-8">
+                    <h3 class="text-2xl font-bold accent-color mb-2">UniConnect App</h3>
+                    <p class="text-gray-400 text-sm mb-6 font-light">Real-time Chat Application: A seamless communication platform built with Flutter and Firebase, featuring instant messaging with sorting algorithms, user authentication, and push notifications.</p>
+                    <div class="flex flex-wrap gap-2"><span class="skill-badge">Dart</span><span class="skill-badge">UI/UX</span><span class="skill-badge">Flutter</span><span class="skill-badge">Firebase</span><span class="skill-badge">Algorithm</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-[#0a0514] reveal">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-[#a855f7] mb-16 text-center">Technical Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Mobile Dev</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">Flutter</span><span class="skill-badge">Dart</span><span class="skill-badge">State Management</span><span class="skill-badge">Firebase</span><span class="skill-badge">SQflite</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Backend</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">Firebase</span><span class="skill-badge">REST API</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Programming</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">C++</span><span class="skill-badge">OOP</span><span class="skill-badge">HTML</span><span class="skill-badge">CSS</span><span class="skill-badge">JavaScript</span><span class="skill-badge">Data Structure</span><span class="skill-badge">Algorithm</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Databases</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">SQL</span><span class="skill-badge">SQflite</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Tools</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">Git</span><span class="skill-badge">GitHub</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">AI & UI</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">API Design</span><span class="skill-badge">Figma</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="soft-skills" class="py-24 bg-[#0f051d] reveal">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Soft <span class="accent-color">Skills</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Thinking</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">Problem Solving</span><span class="skill-badge">Critical Thinking</span><span class="skill-badge">Analytical Skills</span><span class="skill-badge">Creativity</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Professional</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">Time Management</span><span class="skill-badge">Adaptability</span><span class="skill-badge">Self-Learning</span><span class="skill-badge">Attention to Detail</span></div></div>
+                <div class="bg-card p-6"><h3 class="text-lg font-bold mb-4 text-purple-300">Social</h3><div class="flex flex-wrap gap-2"><span class="skill-badge">Teamwork</span><span class="skill-badge">Effective Communication</span><span class="skill-badge">Leadership</span><span class="skill-badge">Emotional Intelligence</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-24 bg-[#0a0514] border-t border-white/5 reveal">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 accent-color">Courses & Education</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-card p-6 text-center flex items-center justify-center min-h-[100px]">Faculty of Computers and Artificial Intelligence</div>
+                <div class="bg-card p-6 text-center flex items-center justify-center min-h-[100px]">Mobile Development (NTI)</div>
+                <div class="bg-card p-6 text-center flex items-center justify-center min-h-[100px]">Frontend Development</div>
+                <div class="bg-card p-6 text-center flex items-center justify-center min-h-[100px]">Internship at CIB (Commercial International Bank)</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-[#0f051d] reveal">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16">My <span class="accent-color">Services</span></h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-card p-8">
+                    <h3 class="text-xl font-bold mb-2">Starter</h3>
+                    <span class="text-3xl font-bold block mb-8 underline decoration-[#a855f7]">1–2 weeks</span>
+                    <ul class="text-sm text-gray-400 space-y-3 text-left services-list pl-4">
+                        <li>Converting Figma designs to Flutter code.</li>
+                        <li>Minimalist & Responsive UI.</li>
+                        <li>Basic App Logic implementation.</li>
+                        <li>Clean & Readable Dart code.</li>
+                    </ul>
+                </div>
+                <div class="bg-card featured-card p-8">
+                    <div class="most-popular">Most Popular</div>
+                    <h3 class="text-xl font-bold mb-2 accent-color">Professional</h3>
+                    <span class="text-4xl font-bold block mb-8 underline decoration-[#a855f7]">3–5 weeks</span>
+                    <ul class="text-sm text-gray-400 space-y-3 text-left services-list pl-4">
+                        <li>Full Firebase Integration (Auth/Firestore).</li>
+                        <li>State Management (BLoC / Cubit).</li>
+                        <li>Secure Electronic Payment Integration.</li>
+                        <li>REST API & JSON Integration.</li>
+                    </ul>
+                </div>
+                <div class="bg-card p-8">
+                    <h3 class="text-xl font-bold mb-2">Premium</h3>
+                    <span class="text-3xl font-bold block mb-8 underline decoration-[#a855f7]">5–8 weeks</span>
+                    <ul class="text-sm text-gray-400 space-y-3 text-left services-list pl-4">
+                        <li>AI-Powered Features (Gemini API Integration).</li>
+                        <li>Advanced Custom Animations.</li>
+                        <li>Push Notifications & Cloud Messaging.</li>
+                        <li>Handling Secure Checkout Flows and Transaction History.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 bg-[#0a0514] border-t border-white/5 reveal">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 accent-color">What People Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-card overflow-hidden group">
+                    <img src="ping1.jpeg" alt="Feedback 1" class="w-full h-auto opacity-80 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="p-4 bg-[#1a0b2e] border-t border-[#3b0764]">
+                        <p class="text-xs text-purple-300 font-medium">Feedback Testimony</p>
+                    </div>
+                </div>
+
+                <div class="bg-card overflow-hidden group">
+                    <img src="ping2.jpeg" alt="Feedback 2" class="w-full h-auto opacity-80 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="p-4 bg-[#1a0b2e] border-t border-[#3b0764]">
+                        <p class="text-xs text-purple-300 font-medium">Professional Review</p>
+                    </div>
+                </div>
+
+                <div class="bg-card overflow-hidden group">
+                    <img src="ping3.jpeg" alt="Feedback 3" class="w-full h-auto opacity-80 group-hover:opacity-100 transition-opacity duration-300">
+                    <div class="p-4 bg-[#1a0b2e] border-t border-[#3b0764]">
+                        <p class="text-xs text-purple-300 font-medium">Project Success</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-[#0f051d] reveal">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 accent-color">Contact Me</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="contact-card"><h4 class="font-bold mb-1 text-purple-300">Phone</h4><p class="text-gray-400">01212630699</p></div>
+                <div class="contact-card"><h4 class="font-bold mb-1 text-purple-300">Email</h4><p class="text-gray-400">maialielslik@gmail.com</p></div>
+
+                <a href="https://www.linkedin.com/in/mai-ali-967711295?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-card block group">
+    <h4 class="font-bold mb-1 text-purple-300 group-hover:text-white">LinkedIn</h4>
+    <p class="text-gray-400 group-hover:underline">View Profile</p>
+</a>
+
+
+            </div>
+            <div class="text-center mt-12">
+                <a href="mailto:maiali@gmail.com" class="bg-[#a855f7] text-white px-10 py-4 rounded-md font-bold hover:bg-[#8b3fd6] transition transform hover:scale-110 inline-block">Message Me</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-white/5 bg-[#0a0514]">
+        <p class="text-gray-600 text-xs uppercase tracking-widest">© 2026 Mai.</p>
+    </footer>
+
+    <script>
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                if (elementTop < windowHeight - 150) { reveals[i].classList.add("active"); }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal();
+    </script>
+</body>
+</html>
